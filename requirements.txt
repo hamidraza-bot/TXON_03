@@ -1,0 +1,6 @@
+streamlit
+pillow
+pytesseract
+requests
+# easyocr  # optional OCR engine — large download (~100 MB+ of models
+             # on first use); uncomment to enable the EasyOCR path.
